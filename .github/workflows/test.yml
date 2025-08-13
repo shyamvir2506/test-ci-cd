@@ -1,0 +1,8 @@
+name: Github Actions demo
+run-name: ${{github.actor}} is testing out Github Actions
+on: [push]
+jobs: 
+    Explore-Github-Actions:
+        runs-on: ubuntu-latest
+        steps:
+            - run: echo " the job was auto trigger by a ${{github.event_name}} event."
